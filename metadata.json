@@ -1,0 +1,8 @@
+{
+  "name": "Vivere - Premium Experiences",
+  "description": "A sophisticated discovery platform for premium places and experiences based on intent and emotion.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ]
+}
